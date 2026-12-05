@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<!-- NEXORA: The Future of Artificial Intelligence | index.html = сайттың құрылымы -->
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <!-- Телефонға бейімделу үшін қажет -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NEXORA — The Future of Artificial Intelligence</title>
+  <meta name="description" content="NEXORA: жасанды интеллект және болашақ технологиялары туралы жоба.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Артқы фондағы жұлдыздар (JavaScript осында сурет салады) -->
+  <canvas id="stars" aria-hidden="true"></canvas>
+
+  <!-- 1. НАВИГАЦИЯ -->
+  <header class="nav">
+    <a href="#home" class="logo">NEXORA</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Мәзір" aria-expanded="false">☰</button>
+    <nav id="menu">
+      <a href="#home">Басты бет</a>
+      <a href="#about">ЖИ деген не?</a>
+      <a href="#abilities">Мүмкіндіктер</a>
+      <a href="#future">Болашақ</a>
+      <a href="#video">Видео</a>
+      <a href="#end">Қорытынды</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. БАСТЫ БЕТ -->
+    <section id="home" class="hero">
+      <div class="hero-text">
+        <p class="tag">Жоба</p>
+        <h1 class="glitch">NEXORA</h1>
+        <h2>The Future of Artificial Intelligence</h2>
+        <p>Жасанды интеллект әлемді қалай өзгертіп жатқанын және ертең бізді не күтіп тұрғанын бірге білейік.</p>
+        <a href="#about" class="btn">Саяхатты бастау</a>
+      </div>
+      <!-- 3D куб: CSS арқылы жасалған -->
+      <div class="scene" id="scene" aria-hidden="true">
+        <div class="cube">
+          <div class="face front">AI</div><div class="face back">AI</div>
+          <div class="face right">AI</div><div class="face left">AI</div>
+          <div class="face top">AI</div><div class="face bottom">AI</div>
+          <div class="core"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ЖИ ДЕГЕН НЕ? -->
+    <section id="about" class="section">
+      <h2 class="title">Жасанды интеллект деген не?</h2>
+      <p class="lead">Жасанды интеллект (ЖИ) — компьютерді адам сияқты үйренуге, ойлануға және шешім қабылдауға үйрететін технология. Ол дайын нұсқаулықты емес, мысалдарды зерттеп, заңдылықтарды өзі табады.</p>
+      <div class="grid g3">
+        <article class="card tilt"><div class="icon">🗂️</div><h3>Деректер</h3><p>ЖИ миллиондаған мәтін, сурет және дыбыс мысалдарынан білім алады.</p></article>
+        <article class="card tilt"><div class="icon">🧠</div><h3>Үйрену</h3><p>Нейрондық желі деректердегі заңдылықтарды тауып, әр қадам сайын дәлірек болады.</p></article>
+        <article class="card tilt"><div class="icon">⚡</div><h3>Шешім</h3><p>Үйренгенін жаңа жағдайға қолданып, жауап береді, болжам жасайды немесе әрекет етеді.</p></article>
+      </div>
+    </section>
+
+    <!-- 3. МҮМКІНДІКТЕР -->
+    <section id="abilities" class="section">
+      <h2 class="title">Жасанды интеллекттің мүмкіндіктері</h2>
+      <div class="grid g3">
+        <article class="card tilt"><div class="icon">💬</div><h3>Тілді түсіну</h3><p>Сұрақтарға жауап береді, мәтінді аударады және хат жазуға көмектеседі.</p></article>
+        <article class="card tilt"><div class="icon">🎨</div><h3>Сурет пен видео</h3><p>Суреттерді таниды, жаңа кескін жасайды, видеоны өңдеуге көмектеседі.</p></article>
+        <article class="card tilt"><div class="icon">🎙️</div><h3>Дауыс</h3><p>Сөйлеуді мәтінге айналдырады, дауыспен басқарылатын көмекшілерді қуаттайды.</p></article>
+        <article class="card tilt"><div class="icon">🩺</div><h3>Медицина</h3><p>Рентген суреттерін талдап, дәрігерге ауруды ерте анықтауға көмектеседі.</p></article>
+        <article class="card tilt"><div class="icon">📚</div><h3>Білім беру</h3><p>Әр оқушының деңгейіне сай түсіндіріп, жеке оқу жоспарын ұсынады.</p></article>
+        <article class="card tilt"><div class="icon">🤖</div><h3>Робототехника</h3><p>Роботтар мен көліктерге қоршаған ортаны көріп, дұрыс қозғалуға көмектеседі.</p></article>
+      </div>
+    </section>
+
+    <!-- 4. БОЛАШАҚ ТЕХНОЛОГИЯЛАРЫ (қадамдар тізбегі) -->
+    <section id="future" class="section">
+      <h2 class="title">Болашақ технологиялары</h2>
+      <ol class="timeline">
+        <li><h3>Жеке ЖИ көмекшілер</h3><p>Әркімнің оқуда, жұмыста және күнделікті өмірде көмектесетін жеке көмекшісі болады.</p></li>
+        <li><h3>Ақылды қалалар</h3><p>Бағдаршамдар, көлік және энергия жүйесі бірге жұмыс істеп, кептелісті азайтады.</p></li>
+        <li><h3>Өздігінен жүретін көлік</h3><p>Жүргізушісіз көліктер жолды қауіпсіз әрі тиімді етеді.</p></li>
+        <li><h3>Кванттық есептеу</h3><p>Ең күрделі есептерді өте жылдам шешетін жаңа буын компьютерлері пайда болады.</p></li>
+        <li><h3>Адам мен ЖИ бірлестігі</h3><p>ЖИ адамды алмастырмайды, керісінше, ойын кеңейтіп, мүмкіндігін арттырады.</p></li>
+      </ol>
+    </section>
+
+    <!-- 5. ВИДЕО -->
+    <section id="video" class="section">
+      <h2 class="title">Менің видеом</h2>
+      <p class="lead">Жасанды интеллект туралы 1 минуттық видеоны Canva және CapCut бағдарламаларында жасадым.</p>
+      <div class="video-box">
+        <video controls preload="metadata" playsinline>
+          <source src="video/nexora.mp4" type="video/mp4">
+          Браузеріңіз видеоны қолдамайды.
+        </video>
+      </div>
+    </section>
+
+    <!-- 6. ҚОРЫТЫНДЫ -->
+    <section id="end" class="section">
+      <h2 class="title">Жоба туралы қорытынды</h2>
+      <p class="lead">NEXORA жобасында жасанды интеллекттің не екенін, қандай мүмкіндіктері барын және болашақта қалай дамитынын зерттедім. Жасанды интеллект — күшті құрал: оны жауапкершілікпен қолданса, ол адамға оқуда, денсаулықта және шығармашылықта көмектеседі.</p>
+      <p class="lead strong">Болашақ бізді күтпейді — оны біз жасаймыз.</p>
+      <a href="#home" class="btn">Жоғарыға оралу</a>
+    </section>
+  </main>
+
+  <footer>© 2026 NEXORA — The Future of Artificial Intelligence</footer>
+  <script src="script.js"></script>
+</body>
+</html>
